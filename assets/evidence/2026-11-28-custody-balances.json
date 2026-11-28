@@ -1,0 +1,43 @@
+{
+  "scope": "Pinned upstream helpers with synthetic state objects; no full cache or beacon-node execution",
+  "lodestarRevision": "b6f233b9647ee48517f0fec4d65eed19dc1e723b",
+  "specRevision": "36888ee87b0faa6ad7804b017a0184e8e6e6a1c6",
+  "sourceUrls": {
+    "balance": "https://raw.githubusercontent.com/ChainSafe/lodestar/b6f233b9647ee48517f0fec4d65eed19dc1e723b/packages/state-transition/src/util/balance.ts",
+    "custody": "https://raw.githubusercontent.com/ChainSafe/lodestar/b6f233b9647ee48517f0fec4d65eed19dc1e723b/packages/beacon-node/src/util/dataColumns.ts",
+    "config": "https://raw.githubusercontent.com/ethereum/consensus-specs/36888ee87b0faa6ad7804b017a0184e8e6e6a1c6/configs/mainnet.yaml"
+  },
+  "config": {
+    "CUSTODY_REQUIREMENT": 4,
+    "VALIDATOR_CUSTODY_REQUIREMENT": 8,
+    "NUMBER_OF_CUSTODY_GROUPS": 128,
+    "BALANCE_PER_ADDITIONAL_CUSTODY_GROUP": 32000000000
+  },
+  "results": [
+    {
+      "fixture": "ten active unslashed validators",
+      "cachedInputGroups": 10,
+      "stateInputGroups": 10
+    },
+    {
+      "fixture": "ten pending validators",
+      "cachedInputGroups": 8,
+      "stateInputGroups": 10
+    },
+    {
+      "fixture": "one pending compounding validator",
+      "cachedInputGroups": 8,
+      "stateInputGroups": 64
+    },
+    {
+      "fixture": "ten active slashed validators",
+      "cachedInputGroups": 8,
+      "stateInputGroups": 10
+    },
+    {
+      "fixture": "eight pending validators: minimum masks difference",
+      "cachedInputGroups": 8,
+      "stateInputGroups": 8
+    }
+  ]
+}
