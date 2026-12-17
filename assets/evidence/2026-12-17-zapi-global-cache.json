@@ -1,0 +1,115 @@
+{
+  "description": "Extracted from the original 2026-12-17 benchmark records. Artifacts and .text hashes were rechecked for this journal; timings were not rerun at publication.",
+  "public_report": "https://github.com/ChainSafe/zapi/pull/99#issuecomment-7812846034",
+  "patch": "https://github.com/ChainSafe/zapi/pull/99",
+  "lodestar_commit": "689bc9dec2259a0159b150956a83f1f8ee4ee699",
+  "zig_version": "0.17.1",
+  "configuration": {
+    "platform": "x86_64 Linux",
+    "targets": [
+      "x86_64-unknown-linux-gnu",
+      "x86_64-unknown-linux-musl"
+    ],
+    "preset": "mainnet",
+    "optimize": "ReleaseSafe",
+    "concurrency": 2,
+    "network": "isolated with unshare -Urn",
+    "cache_setup": "Same prefetched global-cache snapshot for each base/head pair, fresh target-local caches, populated zig-pkg"
+  },
+  "runs": [
+    {
+      "run": "base-1",
+      "started_at": "2026-12-17T16:17:51.988420+00:00",
+      "zapi_commit": "3f9b698aac2503bb8418cb69edbfedd380e7b0dc",
+      "wall_seconds": 217.9284032410942,
+      "exit_code": 0,
+      "target_local_maker_count": 2,
+      "artifacts": {
+        "x86_64-unknown-linux-gnu": {
+          "size_bytes": 68835200,
+          "sha256": "72de809e2e8d066ccc2fdd18b5d25abea7f8e561b5d6c69b91fedc9b3e1bdfb6",
+          "text_section_sha256": "56cac94c4ed2976f55f46b99b411d163ea2409ace78f221ea10cc5d5809e9704"
+        },
+        "x86_64-unknown-linux-musl": {
+          "size_bytes": 52267960,
+          "sha256": "7916c00171ba2b180af063d73948a150af8fa729c22eb05fc6e63a6b831438d3",
+          "text_section_sha256": "ba8f5d2b465f75c6e101cdb28479f897cc2511a8ff8e6b08ddba94cb0fb03294"
+        }
+      }
+    },
+    {
+      "run": "head-1",
+      "started_at": "2026-12-17T16:21:30.043312+00:00",
+      "zapi_commit": "6209a8c30cbe0524b7370586b81e1b12d17f975b",
+      "wall_seconds": 143.08305507479236,
+      "exit_code": 0,
+      "target_local_maker_count": 0,
+      "artifacts": {
+        "x86_64-unknown-linux-gnu": {
+          "size_bytes": 68835088,
+          "sha256": "6cb0e465db50b96ad43f5b5374e92bf6987f202531077e0bfc6d0c72a6e43cf0",
+          "text_section_sha256": "56cac94c4ed2976f55f46b99b411d163ea2409ace78f221ea10cc5d5809e9704"
+        },
+        "x86_64-unknown-linux-musl": {
+          "size_bytes": 52267832,
+          "sha256": "f4a2f8bcfcc79319a1bec7a363e5a038145b69e75f0a649a1ad3beb30906aa6c",
+          "text_section_sha256": "ba8f5d2b465f75c6e101cdb28479f897cc2511a8ff8e6b08ddba94cb0fb03294"
+        }
+      }
+    },
+    {
+      "run": "head-2",
+      "started_at": "2026-12-17T16:24:08.090802+00:00",
+      "zapi_commit": "6209a8c30cbe0524b7370586b81e1b12d17f975b",
+      "wall_seconds": 142.8384810872376,
+      "exit_code": 0,
+      "target_local_maker_count": 0,
+      "artifacts": {
+        "x86_64-unknown-linux-gnu": {
+          "size_bytes": 68835088,
+          "sha256": "8cab2499be37e45cf63f996d0da7af7d0d07d2ae7ae21e6ee27152dba2b101f4",
+          "text_section_sha256": "56cac94c4ed2976f55f46b99b411d163ea2409ace78f221ea10cc5d5809e9704"
+        },
+        "x86_64-unknown-linux-musl": {
+          "size_bytes": 52267832,
+          "sha256": "7036f9b1258a210d0d9edc0b0b9f3569e6eb3f08a89fed34fa6236106a6cb588",
+          "text_section_sha256": "ba8f5d2b465f75c6e101cdb28479f897cc2511a8ff8e6b08ddba94cb0fb03294"
+        }
+      }
+    },
+    {
+      "run": "base-2",
+      "started_at": "2026-12-17T16:26:31.049804+00:00",
+      "zapi_commit": "3f9b698aac2503bb8418cb69edbfedd380e7b0dc",
+      "wall_seconds": 216.27265109308064,
+      "exit_code": 0,
+      "target_local_maker_count": 2,
+      "artifacts": {
+        "x86_64-unknown-linux-gnu": {
+          "size_bytes": 68835200,
+          "sha256": "a32fc0c700c999a9ed9c4f236e2ea6b59070d57eae817a2706555218513e784a",
+          "text_section_sha256": "56cac94c4ed2976f55f46b99b411d163ea2409ace78f221ea10cc5d5809e9704"
+        },
+        "x86_64-unknown-linux-musl": {
+          "size_bytes": 52267960,
+          "sha256": "3b92c09f4b7fcea9b445a7188fbe8c63f175e7bac0c8d0bd5d744706369db12b",
+          "text_section_sha256": "ba8f5d2b465f75c6e101cdb28479f897cc2511a8ff8e6b08ddba94cb0fb03294"
+        }
+      }
+    }
+  ],
+  "summary": {
+    "base_mean_seconds": 217.10052716708742,
+    "head_mean_seconds": 142.96076808101498,
+    "saved_seconds": 74.13975908607244,
+    "reduction_percent": 34.1499673232079,
+    "artifact_count": 8,
+    "text_sections_match_per_target": true
+  },
+  "limits": [
+    "Two runs per revision, one host.",
+    "Only the mainnet variant of two Linux targets, not the full CI matrix.",
+    "Matching .text sections are not whole-file reproducibility or runtime correctness tests.",
+    "No performance claim for beacon-node runtime or consensus processing."
+  ]
+}
